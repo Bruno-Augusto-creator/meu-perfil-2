@@ -1,0 +1,17 @@
+{
+    "perfil": {
+        "nome": "Bruno",
+        "idade": 16
+    },
+    "endereco":{
+        "rua":"Rua Miguel Arcangelo Rossa",
+        "bairro":"Bateias",
+        "cep":"83648-000"
+    },
+    "escolaridade":{
+        "escola":"Otalipio Pereira de Andrade",
+        "curso":"Ds",
+        "conclusao":"2027"
+
+    }
+}

@@ -1,0 +1,30 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<div class="card" id="endereco"></div>
+        <div>
+            <div class="card">
+                <div class="button-container">
+                <button class="back-button" onclick="window.location.href='index.html'">Voltar</button>
+                    </div>
+        </div>
+    <script>
+        fetch('http://localhost:3000/endereco')
+            .then(response => response.json())
+            .then(data => {
+                const enderecoDiv = document.getElementById('endereco');
+                enderecoDiv.innerHTML = `
+                    <h2>Endereço</h2>
+                    <p><strong>Rua:</strong> ${data.rua}</p>    
+                    <p><strong>Bairro:</strong> ${data.bairro}</p>
+                    <p><strong>Cep:</strong> ${data.cep}</p>
+                `;
+            })
+            .catch(error => console.error('Erro ao carregar o endereco:', error));
+    </script>
+</body>
+</html>
